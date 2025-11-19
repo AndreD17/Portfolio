@@ -36,7 +36,7 @@ function AboutCard() {
           </ul>
 
           <p style={{ color: "rgb(155 126 172)" }}>
-            "Strive to build things that make a difference!"{" "}
+            "It might be today.it might be tommorow or next tommorow!"{" "}
           </p>
           <footer className="blockquote-footer">Damilare</footer>
         </blockquote>

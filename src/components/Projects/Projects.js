@@ -7,7 +7,7 @@ import emotion from "../../Assets/Projects/emotion.png";
 import editor from "../../Assets/Projects/codeEditor.png";
 import chatify from "../../Assets/Projects/chatify.png";
 import suicide from "../../Assets/Projects/suicide.png";
-import bitsOfCode from "../../Assets/Projects/blog.png";
+
 
 function Projects() {
   return (
@@ -23,23 +23,35 @@ function Projects() {
         <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
           <Col md={4} className="project-card">
             <ProjectCard
-              imgPath={chatify}
+              imgPath={editor}
               isBlog={false}
-              title="Chatify"
-              description="Personal Chat Room or Workspace to share resources and hangout with friends build with react.js, Material-UI, and Firebase. Have features which allows user for realtime messaging, image sharing as well as supports reactions on messages."
-              ghLink="https://github.com/soumyajit4419/Chatify"
-              demoLink="https://chatify-49.web.app/"
+              title="Real Estate E-commerce website"
+              description="A complete E-commerce Real estate web app with functionalities such as; Add, remove, udate an delete  listsings. This apps also allows user to be authenticated
+              and it allows authenticated users to be able to add listings, delete listings and update listings, while unauthenticated users
+              can contact landlords via email."
+              ghLink="https://github.com/AndreD17/Estate-ecom-MERN"
+              demoLink="https://estate-ecom-mern.onrender.com"              
             />
           </Col>
 
           <Col md={4} className="project-card">
             <ProjectCard
-              imgPath={bitsOfCode}
+              imgPath={chatify}
               isBlog={false}
-              title="Bits-0f-C0de"
-              description="My personal blog page build with Next.js and Tailwind Css which takes the content from makdown files and renders it using Next.js. Supports dark mode and easy to write blogs using markdown."
-              ghLink="https://github.com/soumyajit4419/Bits-0f-C0de"
-              demoLink="https://blogs.soumya-jit.tech/"
+              title="Shopper Ecommerce Website"
+              description="This is a Node.js + Express + MongoDB backend for an ecommerce application. It provides APIs for managing products, user authentication, carts, and image uploads."
+              ghLink="https://github.com/AndreD17/Ecommerce-project-backend"
+              demoLink="https://ecommerce-project1-cfyh.onrender.com/"
+            />
+          </Col>
+          <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={leaf}
+              isBlog={false}
+              title=" Task Manager App"
+              description="A robust backend API for managing tasks. Built with Node.js, Express, Sequelize, and PostgreSQL. It supports user authentication and full CRUD operations on tasks, along with scheduled email notifications for due tasks."
+              ghLink="https://github.com/AndreD17/Task-manager-backend"
+              demoLink="https://task-manager-frontend-8nkw.onrender.com/"
             />
           </Col>
 
@@ -47,21 +59,9 @@ function Projects() {
             <ProjectCard
               imgPath={editor}
               isBlog={false}
-              title="Editor.io"
-              description="Online code and markdown editor build with react.js. Online Editor which supports html, css, and js code with instant view of website. Online markdown editor for building README file which supports GFM, Custom Html tags with toolbar and instant preview.Both the editor supports auto save of work using Local Storage"
-              ghLink="https://github.com/soumyajit4419/Editor.io"
-              demoLink="https://editor.soumya-jit.tech/"              
-            />
-          </Col>
-
-          <Col md={4} className="project-card">
-            <ProjectCard
-              imgPath={leaf}
-              isBlog={false}
-              title="Plant AI"
-              description="Used the plant disease dataset from Kaggle and trained a image classifer model using 'PyTorch' framework using CNN and Transfer Learning with 38 classes of various plant leaves. The model was successfully able to detect diseased and healthy leaves of 14 unique plants. I was able to achieve an accuracy of 98% by using Resnet34 pretrained model."
-              ghLink="https://github.com/soumyajit4419/Plant_AI"
-              demoLink="https://plant49-ai.herokuapp.com/"
+              title=" To-Do List App in C"
+              description="A simple command-line To-Do List Application written in C that allows users to:"
+              ghLink="https://github.com/AndreD17/To-do"             
             />
           </Col>
 
@@ -69,22 +69,21 @@ function Projects() {
             <ProjectCard
               imgPath={suicide}
               isBlog={false}
-              title="Ai For Social Good"
-              description="Using 'Natural Launguage Processing' for the detection of suicide-related posts and user's suicide ideation in cyberspace  and thus helping in sucide prevention."
-              ghLink="https://github.com/soumyajit4419/AI_For_Social_Good"
-              // demoLink="https://www.youtube.com/watch?v=dQw4w9WgXcQ&ab_channel=RickAstley" <--------Please include a demo link here
-            />
+              title="Number Guessing Game! in C"
+              description="Welcome to the Number Guessing Game! In this game, you will attempt to guess a randomly generated number within a specified range.
+              The game provides feedback on whether your guess is too high or too low, and continues until you guess the number correctly."
+              ghLink="https://github.com/AndreD17/HashAPI"
+              />
           </Col>
 
           <Col md={4} className="project-card">
             <ProjectCard
               imgPath={emotion}
               isBlog={false}
-              title="Face Recognition and Emotion Detection"
-              description="Trained a CNN classifier using 'FER-2013 dataset' with Keras and tensorflow backened. The classifier sucessfully predicted the various types of emotions of human. And the highest accuracy obtained with the model was 60.1%.
-              Then used Open-CV to detect the face in an image and then pass the face to the classifer to predict the emotion of a person."
-              ghLink="https://github.com/soumyajit4419/Face_And_Emotion_Detection"
-              // demoLink="https://blogs.soumya-jit.tech/"      <--------Please include a demo link here 
+              title="Hashtable API"
+              description="This is a simple Hashtable API built using Node.js and Express.js. It allows users to register usernames, check if a username exists, 
+              remove usernames, and retrieve all registered usernames using a custom SimpleHashSet class.."
+              ghLink="https://github.com/AndreD17/HashAPI"
             />
           </Col>
         </Row>

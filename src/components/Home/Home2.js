@@ -32,7 +32,7 @@ function Home2() {
               <i>
                 <b className="purple">
                   {" "}
-                  Web Applications, Backend Integration Solutions,{" "}
+                  Web Applications, Backend Integration Solutions, Blockchain development{" "}
                 </b>
               </i>
               and exploring new ways to build tools that can make human life easier.
