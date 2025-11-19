@@ -1,76 +1,148 @@
-<h2 align="center">
-  Portfolio Website - v2.0<br/>
-  <a href="https://soumyajit.vercel.app/" target="_blank">soumyajit.tech</a>
-</h2>
-<div align="center">
-  <img alt="Demo" src="./Images/readme-img1.png" />
-</div>
 
-<br/>
+---
 
-<center>
+# 🌟 **Andred17 – Personal Portfolio Website**
 
-[![forthebadge](https://forthebadge.com/images/badges/built-with-love.svg)](https://forthebadge.com) &nbsp;
-[![forthebadge](https://forthebadge.com/images/badges/made-with-javascript.svg)](https://forthebadge.com) &nbsp;
-[![forthebadge](https://forthebadge.com/images/badges/open-source.svg)](https://forthebadge.com) &nbsp;
-![GitHub Repo stars](https://img.shields.io/github/stars/soumyajit4419/Portfolio?color=red&logo=github&style=for-the-badge) &nbsp;
-![GitHub forks](https://img.shields.io/github/forks/soumyajit4419/Portfolio?color=red&logo=github&style=for-the-badge)
+![Portfolio Banner](https://img.shields.io/badge/Portfolio-Website-blueviolet?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
+![Tech](https://img.shields.io/badge/React.js-Frontend-informational?style=flat\&logo=react)
 
-</center>
+A modern, responsive, and interactive **developer portfolio website** built with **React.js**.
+This portfolio highlights my experience, skills, and the projects I’ve built as a **Backend Developer**.
 
-<h3 align="center">
-    🔹
-    <a href="https://github.com/soumyajit4419/Portfolio/issues">Report Bug</a> &nbsp; &nbsp;
-    🔹
-    <a href="https://github.com/soumyajit4419/Portfolio/issues">Request Feature</a>
-</h3>
+---
 
-## TL;DR
+## 🚀 **Live Demo**
 
-You can fork this repo to modify and make changes of your own. Please give me proper credit by linking back to [Soumyajit4419](https://github.com/soumyajit4419/Portfolio). Thanks!
+👉 **[https://your-portfolio-link.com](https://your-portfolio-link.com)**
+*(replace with your actual deployed link)*
 
-## Built With
+---
 
-My personal portfolio <a href="https://soumyajit.vercel.app/" target="_blank">soumyajit.tech</a> which features some of my github projects as well as my resume and technical skills.<br/>
+## ✨ **Features**
 
-This project was built using these technologies.
+* ⚡ Fast and responsive
+* 🎨 Modern UI with animations
+* 📂 Project showcase with images & links
+* 🧑‍💻 Skills & stack section
+* 📨 Contact section
+* 🔐 Clean and reusable React components
+* 🌙 Dark-themed design
 
-- React.js
-- Node.js
-- Express.js
-- CSS3
-- VsCode
-- Vercel
+---
 
-## Features
+## 🛠️ **Tech Stack**
 
-**📖 Multi-Page Layout**
+| Category            | Technologies                   |
+| ------------------- | ------------------------------ |
+| **Frontend**        | React.js, React-Bootstrap, CSS |
+| **Icons**           | React Icons                    |
+| **Deployment**      | Render / Vercel / Netlify      |
+| **Version Control** | Git & GitHub                   |
 
-**🎨 Styled with React-Bootstrap and Css with easy to customize colors**
+---
 
-**📱 Fully Responsive**
+## 📁 **Project Structure**
 
-## Getting Started
+```
+Portfolio/
+ ┣ src/
+ ┃ ┣ Assets/         # Images & graphics
+ ┃ ┣ Components/     # Reusable UI components
+ ┃ ┣ styles/         # Global CSS
+ ┃ ┗ App.js
+ ┣ public/
+ ┣ package.json
+ ┗ README.md
+```
 
-Clone down this repository. You will need `node.js` and `git` installed globally on your machine.
+---
 
-## 🛠 Installation and Setup Instructions
+## 🧪 **Run Locally**
 
-1. Installation: `npm install`
+### 1️⃣ Clone the repo
 
-2. In the project directory, you can run: `npm start`
+```bash
+git clone https://github.com/Andred17/Portfolio.git
+cd Portfolio
+```
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
-The page will reload if you make edits.
+### 2️⃣ Install packages
 
-## Usage Instructions
+```bash
+npm install
+```
 
-Open the project folder and Navigate to `/src/components/`. <br/>
-You will find all the components used and you can edit your information accordingly.
+### 3️⃣ Start the dev server
 
-### Show your support
+```bash
+npm start
+```
 
-Give a ⭐ if you like this website!
+Your app runs here:
+👉 **[http://localhost:3000](http://localhost:3000)**
 
-<a href="https://www.buymeacoffee.com/soumyajit4419" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-violet.png" alt="Buy Me A Coffee" height= "60px" width= "217px" ></a>
+---
+
+## 🧱 **Build for Production**
+
+```bash
+npm run build
+```
+
+---
+
+## 🚀 **Deploy Options**
+
+You can deploy easily on:
+
+### **Vercel**
+
+```bash
+vercel deploy
+```
+
+### **Netlify**
+
+Drag & drop the `build/` folder
+*or use CLI:*
+
+```bash
+netlify deploy
+```
+
+---
+
+## 📸 **Screenshots**
+
+*Add your portfolio screenshots here (I can help design them if you want).*
+
+---
+
+## 🤝 **Contributing**
+
+Contributions are welcome!
+Feel free to fork, improve, and submit a pull request.
+
+---
+
+## 📬 **Contact**
+
+**👨‍💻 Lawal Damilare Samuel**
+Backend Developer | Lagos, Nigeria
+
+📧 Email: **[Damilaresam96@gmail.com](mailto:Damilaresam96@gmail.com)**
+🐙 GitHub: **[https://github.com/Andred17](https://github.com/Andred17)**
+🔗 LinkedIn: **[https://linkedin.com/in/Damilaresam](https://linkedin.com/in/Damilaresam)**
+
+---
+
+# ⭐ **If you like this portfolio, please star the repo!**
+
+It motivates me to build more. 😊
+
+
+## 🙏 Credits
+This portfolio design was originally forked from  
+**[soumyajit4419/Portfolio](https://github.com/soumyajit4419/Portfolio)**  
+All modifications and customizations were made by me.
